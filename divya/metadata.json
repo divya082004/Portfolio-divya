@@ -1,0 +1,6 @@
+{
+  "name": "Route Map Portfolio",
+  "description": "An interactive map-styled portfolio of Divya S, highlighting UX/UI, front-end development, mobile app studios, and learning paths with active route tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
